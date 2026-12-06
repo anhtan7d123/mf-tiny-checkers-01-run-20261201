@@ -55,14 +55,14 @@ def ev(b,side):
   if pc=="b":
    nb+=1;sb+=100+r*3+c+(10 if r==0 else 0)+(12 if r==6 else 0)
   elif pc=="B":
-   nb+=1;sb+=160+c*2
+   nb+=1;sb+=165+c*2
   elif pc=="w":
    nw+=1;sw+=100+(7-r)*3+c+(10 if r==7 else 0)+(12 if r==1 else 0)
   else:
-   nw+=1;sw+=160+c*2
+   nw+=1;sw+=165+c*2
  d=sb-sw
  if nb+nw<18:d+=d*(18-nb-nw)//16
- return d if side=="b"else -d
+ return(d if side=="b"else -d)+5
 INF=999999
 TT={}
 KL=[None]*20
